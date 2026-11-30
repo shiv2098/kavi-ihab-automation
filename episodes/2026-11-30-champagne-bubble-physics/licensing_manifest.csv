@@ -1,0 +1,18 @@
+asset,type,source/creator,licence/rights,status
+scene_01_hook.png,original code-generated illustration,Created in this package,Original artwork; no third-party imagery,Included in ZIP
+scene_02_nucleation.png,original code-generated illustration,Created in this package,Original artwork; no third-party imagery,Included in ZIP
+scene_03_clean_wake.png,original code-generated illustration,Created in this package,Original artwork; no third-party imagery,Included in ZIP
+scene_04_surfactant.png,original code-generated illustration,Created in this package,Original artwork; no third-party imagery,Included in ZIP
+scene_05_lift_reversal.png,original code-generated illustration,Created in this package,Original artwork; no third-party imagery,Included in ZIP
+scene_06_experiments.png,original code-generated illustration,Created in this package,Original artwork; no third-party imagery,Included in ZIP
+scene_07_payoff.png,original code-generated illustration,Created in this package,Original artwork; no third-party imagery,Included in ZIP
+bubble_chain_mechanism.svg,original code-generated diagram,Created in this package,Original artwork; no third-party imagery,Included in ZIP
+fizz_bed.wav,procedural SFX,Synthesized in this package,Original oscillator/noise; no third-party samples,Included in ZIP
+bubble_pop.wav,procedural SFX,Synthesized in this package,Original oscillator/noise; no third-party samples,Included in ZIP
+soft_whoosh.wav,procedural SFX,Synthesized in this package,Original oscillator/noise; no third-party samples,Included in ZIP
+glass_tinkle.wav,procedural SFX,Synthesized in this package,Original oscillator/noise; no third-party samples,Included in ZIP
+Atasi et al. 2023,research reference,https://doi.org/10.1103/PhysRevFluids.8.053601,Research cited for facts; no figures copied,Reference only
+Liger-Belair et al. 2006,research reference,https://doi.org/10.1021/jp0640427,Research cited for nucleation facts; no figures copied,Reference only
+Kokoro-82M,planned TTS model,https://huggingface.co/hexgrad/Kokoro-82M,Model card lists Apache-2.0 weights; preserve notices and check voice-pack terms,Not installed
+Whisper,planned ASR tool,https://github.com/openai/whisper,MIT code licence; local inference planned,Not installed
+FFmpeg,video tool,https://ffmpeg.org/,Build licence depends on configuration,Used for visual preview
