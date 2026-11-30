@@ -3,6 +3,7 @@
 Zero-cost, review-first science Shorts production workspace for Kavi_ihab.
 
 ## Latest episodes
+- [30 Nov 2026 — Why Do Champagne Bubbles Rise in Perfect Lines?](episodes/2026-11-30-champagne-bubble-physics/README.md)
 - [27 Nov 2026 — Why Do Fish Make a Wave When Birds Attack?](episodes/2026-11-27-fish-wave-defense/README.md)
 - [26 Nov 2026 — How Dolphins Sleep Without Missing a Breath](episodes/2026-11-26-dolphin-half-brain-sleep/README.md)
 - [25 Nov 2026 — How Can a Bridge Made of Ants Move?](episodes/2026-11-25-army-ant-bridges/README.md)
