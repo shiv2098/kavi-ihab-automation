@@ -1,0 +1,15 @@
+file '../visuals/scene_01_hook.png'
+duration 7
+file '../visuals/scene_02_air_path.png'
+duration 8
+file '../visuals/scene_03_bone_path.png'
+duration 8
+file '../visuals/scene_04_combined.png'
+duration 8
+file '../visuals/scene_05_recording.png'
+duration 8
+file '../visuals/scene_06_mix.png'
+duration 8
+file '../visuals/scene_07_payoff.png'
+duration 6
+file '../visuals/scene_07_payoff.png'
