@@ -1,0 +1,20 @@
+asset,type,source_or_creator,licence_or_rights,status
+scene_01_hook.png,original code-generated artwork,Created in package,Original illustration; no third-party media,Included
+scene_02_air_path.png,original code-generated artwork,Created in package,Original illustration; no third-party media,Included
+scene_03_bone_path.png,original code-generated artwork,Created in package,Original illustration; no third-party media,Included
+scene_04_combined.png,original code-generated artwork,Created in package,Original illustration; no third-party media,Included
+scene_05_recording.png,original code-generated artwork,Created in package,Original illustration; no third-party media,Included
+scene_06_mix.png,original code-generated artwork,Created in package,Original illustration; no third-party media,Included
+scene_07_payoff.png,original code-generated artwork,Created in package,Original illustration; no third-party media,Included
+thumbnail_1280x720.png,original code-generated artwork,Created in package,Original illustration; no third-party media,Included
+thumbnail_vertical_1080x1920.png,original code-generated artwork,Created in package,Original illustration; no third-party media,Included
+air_sweep.wav,procedural SFX,Synthesized in package,Original oscillator/noise; no third-party samples,Included
+bone_resonance.wav,procedural SFX,Synthesized in package,Original oscillator/noise; no third-party samples,Included
+record_click.wav,procedural SFX,Synthesized in package,Original oscillator/noise; no third-party samples,Included
+final_resolve.wav,procedural SFX,Synthesized in package,Original oscillator/noise; no third-party samples,Included
+University of Tokyo article,research reference,https://www.u-tokyo.ac.jp/focus/en/features/z1304_00237.html,Cited for facts; no image copied,Reference only
+Orepic et al. 2023,research paper,https://doi.org/10.1098/rsos.221561,Cited for facts; no figure copied,Reference only
+Scientific American 2009,research reference,https://www.scientificamerican.com/article/why-does-my-voice-sound-different/,Cited for facts; no image copied,Reference only
+Kokoro-82M,planned TTS model,https://huggingface.co/hexgrad/Kokoro-82M,Model card lists Apache-2.0 weights; preserve notices and check voice-pack terms,Not installed
+Whisper,planned ASR tool,https://github.com/openai/whisper,MIT code licence; local inference planned,Not installed
+FFmpeg,video tool,https://ffmpeg.org/,Build licence depends on configuration,Used for visual preview
