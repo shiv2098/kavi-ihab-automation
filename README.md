@@ -1,5 +1,7 @@
 # kavi-ihab-automation
 
+- [1 Dec 2026 — Why Does Your Voice Sound Different in Recordings?](episodes/2026-12-01-voice-recording-bone-conduction/README.md)
+
 Zero-cost, review-first science Shorts production workspace for Kavi_ihab.
 
 ## Latest episodes
