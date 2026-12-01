@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,000
+Why does your own voice sound like a stranger
+
+2
+00:00:04,000 --> 00:00:05,200
+when you hear a recording?
+
+3
+00:00:05,200 --> 00:00:09,600
+When you speak, your voice reaches your inner ear
+
+4
+00:00:09,600 --> 00:00:11,200
+by two routes.
+
+5
+00:00:11,200 --> 00:00:16,000
+Some sound travels through the air, enters your ear canal,
+
+6
+00:00:16,000 --> 00:00:22,000
+vibrates your eardrum and passes through three tiny middle-ear bones.
+
+7
+00:00:22,000 --> 00:00:26,000
+At the same time, vibrations from your vocal tract
+
+8
+00:00:26,000 --> 00:00:30,800
+travel through the soft tissues and bones of your head
+
+9
+00:00:30,800 --> 00:00:32,000
+to the cochlea.
+
+10
+00:00:32,000 --> 00:00:37,200
+That second route adds a different, often deeper-sounding mix
+
+11
+00:00:37,200 --> 00:00:40,000
+to the voice you hear while speaking.
+
+12
+00:00:40,000 --> 00:00:42,800
+A microphone mostly captures the airborne sound.
+
+13
+00:00:42,800 --> 00:00:46,400
+Play it back, and the bone-conducted part is missing—
+
+14
+00:00:46,400 --> 00:00:51,200
+so the familiar blend can sound thinner or higher.
+
+15
+00:00:51,200 --> 00:00:56,000
+Experiments show bone-conducted vibration also helps people distinguish their own voice.
+
+16
+00:00:56,000 --> 00:00:58,000
+The recording isn't necessarily wrong.
+
+17
+00:00:58,000 --> 00:01:02,000
+You're simply hearing a different acoustic pathway.
