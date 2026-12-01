@@ -1,0 +1,1 @@
+Visual-only preview was rendered and verified at 53.00 seconds, 1080×1920, 24 fps. It contains no narration or final captions. Generate approved narration and final Whisper captions, then run render_final_with_ffmpeg.sh. The scenes_concat.txt file is the still-image sequence for final assembly.
