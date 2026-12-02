@@ -1,0 +1,15 @@
+asset,type,origin,license_or_rights,notes
+scene_01.png,image,Original procedural illustration generated locally for this episode,Original artwork; no external source,Stylized striped skunk and forest
+scene_02.png,image,Original procedural data graphic,Original artwork; no external source,Field study figures from cited paper
+scene_03.png,image,Original procedural illustration,Original artwork; no external source,Striped skunk warning posture
+scene_04.png,image,Original procedural illustration,Original artwork; no external source,Tall grass occlusion
+scene_05.png,image,Original procedural diagram,Original artwork; no external source,Sound and substrate waves labelled as hypothesis
+scene_06.png,image,Original procedural scientific schematic,Original artwork; no external source,Paired scent glands; schematic not to scale
+scene_07.png,image,Original procedural illustration,Original artwork; no external source,Escape behaviour
+thumbnail_1280x720.png,image,Original procedural artwork,Original artwork; no external source,16:9 thumbnail
+thumbnail_vertical_1080x1920.png,image,Original procedural artwork,Original artwork; no external source,Vertical cover
+storyboard_contact_sheet.png,image,Original procedural artwork,Original artwork; no external source,Seven-scene contact sheet
+warning_sequence_mechanism.svg,diagram,Original SVG created locally,Original artwork; no external source,Scientific schematic
+procedural_forest_ambience_and_stomps.wav,audio,Generated from mathematical noise and oscillators,Original procedural audio,No samples or third-party recordings
+DejaVu Sans font,typography,System font rasterized into images,DejaVu font licence,Font file not redistributed; https://dejavu-fonts.github.io/License.html
+Research references,text,External papers and government/educational pages,Cite authors and link to source; check rights before reusing figures,Research facts paraphrased
