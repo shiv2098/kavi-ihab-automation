@@ -1,0 +1,5 @@
+# How Does a Fish Hit an Insect Above Water?
+
+How can a fish hit an insect sitting above the water? The archerfish fires a jet from its mouth, knocking prey off leaves and branches. But aiming is harder than it looks. Its eyes are underwater, while the target is in air. Light bends as it crosses the water surface, shifting where the target appears. The fish must compensate for that refraction—and for gravity, which curves the water's flight. It also adjusts the jet itself. Researchers found that the fish changes how its mouth opens and closes, timing the water so the jet's front gathers into a focused mass just before impact. And it braces for recoil: its fins make rapid, coordinated movements as the shot leaves. This is not simply spitting. It is a learned, finely controlled hunting system.
+
+Word count: 130.
